@@ -1,21 +1,18 @@
-node_modules/
-dist/
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
 build/
-target/
+dist/
+# 运行输出（处置工单/汇总/日志）
+out/
+# 环境与日志
 .env
 .env.local
 *.log
-*.pid
+# 系统
 .DS_Store
-coverage/
-.turbo/
-data/*.db
-data/*.db-journal
-data/*.mv.db
-data/*.trace.db
-venv/
-__pycache__/
-*.pyc
-.mypy_cache/
-vendor/
-.phpunit.result.cache
