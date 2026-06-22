@@ -1,0 +1,28 @@
+{
+  "timestamp": "20260622_162528",
+  "input_dir": "./examples",
+  "output_dir": "./output",
+  "confirm": false,
+  "thresholds": {
+    "emergency": 7,
+    "high": 30,
+    "mid": 60
+  },
+  "total_records": 60,
+  "dirty_records": 9,
+  "clean_records": 51,
+  "disposal_summary": {
+    "已过期": 0,
+    "紧急临期": 2,
+    "高度临期": 12,
+    "中度临期": 27,
+    "正常库存": 10
+  },
+  "work_order_count": 0,
+  "return_summary": {
+    "total_return_batches": 0,
+    "total_return_quantity": 0,
+    "total_estimated_refund": 0,
+    "total_net_recovery": 0
+  }
+}
